@@ -1,0 +1,13 @@
+This is Test File 1
+============================================
+Created: 2026-08-30
+Content: Sample text file for FileShareX testing
+This file will be uploaded via the FileShareX application
+to demonstrate the file sharing functionality.
+
+Features being tested:
+- File upload
+- QR code generation
+- Share link creation
+- Expiry timestamp
+- Download capability
